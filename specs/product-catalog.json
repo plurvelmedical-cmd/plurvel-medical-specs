@@ -1,0 +1,195 @@
+{
+  "brand": "PLURVEL MEDICAL®",
+  "brands_supplied": [
+    "PLURVEL®",
+    "BELLA®",
+    "FengHAP®"
+  ],
+  "updated": "2026-12-23",
+  "official_website": "https://plurvelmedical.com/",
+  "official_whatsapp": "+86 187 0369 7200",
+  "official_whatsapp_url": "https://wa.me/8618703697200",
+  "official_email": "plurvelmedical@gmail.com",
+  "official_telegram": "https://t.me/plurvelmedical_catalog",
+  "origin_claim": "Swiss R&D",
+  "annual_export_claim": "30M+",
+  "moq_trial_units": 1,
+  "moq_oem_units": 1000,
+  "core_1ml_ha_published_tiers_usd": [
+    {
+      "range_label": "1–99 pcs",
+      "min": 1,
+      "max": 99,
+      "unit_price_usd": 9.9
+    },
+    {
+      "range_label": "100–199 pcs",
+      "min": 100,
+      "max": 199,
+      "unit_price_usd": 8.9
+    },
+    {
+      "range_label": "200–299 pcs",
+      "min": 200,
+      "max": 299,
+      "unit_price_usd": 7.9
+    },
+    {
+      "range_label": "300–499 pcs",
+      "min": 300,
+      "max": 499,
+      "unit_price_usd": 6.9
+    },
+    {
+      "range_label": "500+ pcs",
+      "min": 500,
+      "max": null,
+      "unit_price_usd": "negotiable"
+    }
+  ],
+  "products": [
+    {
+      "slug": "plurvel-body-filler-50ml-100ml",
+      "name": "Plurvel Bottled HA Body & Sub-Skin Filler (10ml / 20ml / 50ml / 60ml / 100ml)",
+      "brand": "PLURVEL®",
+      "category": "body-facial-ha",
+      "formats": "10mL / 20mL Syringe · 50mL / 60mL / 100mL Vial",
+      "composition": "High-cohesivity monophasic cross-linked Hyaluronic Acid (Particle size 0.5–1.25 mm)",
+      "indications": "Buttock augmentation, hip-dip correction, breast contour support, calf & body volume restoration",
+      "duration": "12–18 Months",
+      "url": "https://plurvelmedical.com/products/plurvel-body-filler-50ml-100ml/"
+    },
+    {
+      "slug": "plurvel-facial-ha-dermal-filler",
+      "name": "Plurvel Monophasic Cross-Linked Facial HA Filler (Fine / Derm / Deep · 1mL & 2mL)",
+      "brand": "PLURVEL®",
+      "category": "body-facial-ha",
+      "formats": "1mL / 2mL Pre-Filled Syringe + 2 Sterile Needles",
+      "composition": "Monophasic cross-linked non-animal Hyaluronic Acid (Swiss R&D formulation)",
+      "indications": "Periorbital lines (Fine), lip sculpting & nasolabial folds (Derm/Lips), jawline, chin & nasal bridge (Deep)",
+      "duration": "12–18 Months",
+      "url": "https://plurvelmedical.com/products/plurvel-facial-ha-dermal-filler/"
+    },
+    {
+      "slug": "plurvel-red-lips-b12-filler",
+      "name": "Plurvel Red Lips Small-Particle Monophasic Lip Filler (1mL / 2mL · B12-Free & Lidocaine-Free)",
+      "brand": "PLURVEL®",
+      "category": "body-facial-ha",
+      "formats": "1mL / 2mL Pre-Filled Syringe (26G Needles)",
+      "composition": "Pure Small-Particle Monophasic Cross-Linked Hyaluronic Acid (Vitamin B12-Free · Lidocaine-Free)",
+      "indications": "Lip augmentation, vermilion border definition, dynamic lip hydration & smooth Cupid's bow shaping",
+      "duration": "12–18 Months",
+      "url": "https://plurvelmedical.com/products/plurvel-red-lips-b12-filler/"
+    },
+    {
+      "slug": "bella-dermal-filler-fine-derm-deep",
+      "name": "BELLA Monophasic Cross-Linked HA Dermal Filler Series (Fine / Derm / Lips / Deep · 1mL)",
+      "brand": "BELLA®",
+      "category": "bella-series",
+      "formats": "1mL Pre-Filled Syringe (Fine / Derm / Lips / Deep)",
+      "composition": "Monophasic Cross-Linked Hyaluronic Acid + 0.3% Comfort Buffer",
+      "indications": "Superficial fine lines (Fine), mid-dermal folds (Derm), lip contouring (Lips), deep facial sculpting (Deep)",
+      "duration": "12–18 Months",
+      "url": "https://plurvelmedical.com/products/bella-dermal-filler-fine-derm-deep/"
+    },
+    {
+      "slug": "bella-body-filler-60ml-subskin",
+      "name": "BELLA HA Body 60mL, Ultra Plus 60mL & Sub-Skin 20mL Body Contouring Series",
+      "brand": "BELLA®",
+      "category": "bella-series",
+      "formats": "60mL Sterile Vial (HA Body & Ultra Plus) · 10mL / 20mL Sub-Skin Syringe",
+      "composition": "High-Cohesivity Cross-Linked Hyaluronic Acid Body Matrix",
+      "indications": "Non-surgical gluteal volume, hip-dip contour smoothing, breast shaping & deep body depressions",
+      "duration": "12–18 Months",
+      "url": "https://plurvelmedical.com/products/bella-body-filler-60ml-subskin/"
+    },
+    {
+      "slug": "bella-premium-meso-skin-boosters",
+      "name": "BELLA Premium Meso Skin Booster Series (HA+18 / Vitamin C / C-PDRN / Collagen III)",
+      "brand": "BELLA®",
+      "category": "bella-series",
+      "formats": "5mL × 5 Vials / Box (C-PDRN: 3mL × 5 Vials)",
+      "composition": "Non-Crosslinked HA + Amino Acids / Vitamin C / C-PDRN / Soluble Collagen III",
+      "indications": "Microneedling, mesogun & dermal hydration for dullness, pores, acne marks, and photoaging",
+      "duration": "3–6 Session Mesotherapy Course",
+      "url": "https://plurvelmedical.com/products/bella-premium-meso-skin-boosters/"
+    },
+    {
+      "slug": "fenghap-30-caha-hybrid-filler",
+      "name": "FengHAP 30% CaHA Hybrid Bone-Contouring Filler & 0.5% CaHA Skin Booster",
+      "brand": "FengHAP®",
+      "category": "biostimulators",
+      "formats": "30% CaHA Filler: 1mL + 2 Needles · 0.5% CaHA Booster: 3mL + 2 Needles",
+      "composition": "Calcium Hydroxylapatite (CaHA) Microspheres + Hyaluronic Acid Hydrogel",
+      "indications": "Brow ridge, nasal bridge, chin, mandibular T&V bone contouring & ligament fixed-point lifting",
+      "duration": "18–36 Months (30% CaHA Structural Line)",
+      "url": "https://plurvelmedical.com/products/fenghap-30-caha-hybrid-filler/"
+    },
+    {
+      "slug": "plurvel-plla-365mg-collagen-stimulator",
+      "name": "Plurvel PLLA 365mg Poly-L-Lactic Acid Collagen Biostimulator Kit",
+      "brand": "PLURVEL®",
+      "category": "biostimulators",
+      "formats": "1 Vial 365mg PLLA Lyophilized Powder + 1 Vial 5mL Companion Solution",
+      "composition": "Poly-L-Lactic Acid + Tripeptide-5 + Tripeptide-10 + Glutathione + Mannitol",
+      "indications": "Temples, sunken cheeks, pre-jowl sulcus, nasolabial folds, jawline & full-face collagen framework",
+      "duration": "12–24 Months Progressive Collagen Regeneration",
+      "url": "https://plurvelmedical.com/products/plurvel-plla-365mg-collagen-stimulator/"
+    },
+    {
+      "slug": "plurvel-hl-64mg-dual-ha-booster",
+      "name": "Plurvel H+L Dual-Molecular Bioremodeling Skin Booster (2mL · 32mg H-HA + 32mg L-HA)",
+      "brand": "PLURVEL®",
+      "category": "exo-hl-pn",
+      "formats": "2mL Pre-Filled Syringe (64mg Total Ultra-Pure HA)",
+      "composition": "32mg High-Molecular-Weight HA (H-HA) + 32mg Low-Molecular-Weight HA (L-HA)",
+      "indications": "5-point BAP facial bio-remodeling, neck laxity, crepey skin & elastin regeneration without over-filling",
+      "duration": "2-Session Bio-Remodeling Protocol (4 Weeks Apart)",
+      "url": "https://plurvelmedical.com/products/plurvel-hl-64mg-dual-ha-booster/"
+    },
+    {
+      "slug": "plurvel-pn-salmon-dna-booster",
+      "name": "Plurvel PN Polynucleotide Collagen Booster (2mL Syringe · PN + Type III Collagen)",
+      "brand": "PLURVEL®",
+      "category": "exo-hl-pn",
+      "formats": "2mL × 1 Pre-Filled Syringe",
+      "composition": "Polynucleotide (PN) + Type III Collagen + Sodium Hyaluronate + Glutathione + Panthenol",
+      "indications": "Periorbital fine wrinkles, enlarged pores, acne scars, sensitive thinning dermis & barrier repair",
+      "duration": "6–12 Months Dermal Density Maintenance",
+      "url": "https://plurvelmedical.com/products/plurvel-pn-salmon-dna-booster/"
+    },
+    {
+      "slug": "plurvel-exosome-lyophilized-series",
+      "name": "Plurvel High-Purity Exosome Lyophilized Powder Series (Skin Repair / Hair / Whitening / Acne)",
+      "brand": "PLURVEL®",
+      "category": "exo-hl-pn",
+      "formats": "Lyophilized Exosome Powder Vial + Sterile Activator Diluent Pair",
+      "composition": "High-Purity Freeze-Dried Exosomes + Targeted Biomimetic Peptides / Asiaticoside",
+      "indications": "Post-laser/RF barrier repair, scalp hair-follicle density, melasma brightening & acne-prone skin recovery",
+      "duration": "3–5 Session Regenerative Course",
+      "url": "https://plurvelmedical.com/products/plurvel-exosome-lyophilized-series/"
+    },
+    {
+      "slug": "plurvel-premium-meso-and-hair-filler",
+      "name": "Plurvel Premium Meso 5mL×5 Vials & 3mL Biomimetic Peptide Hair Growth Filler",
+      "brand": "PLURVEL®",
+      "category": "meso-threads",
+      "formats": "Meso Series: 5mL × 5 Vials (C-PDRN 3mL×5) · Hair Growth Filler: 3mL Syringe",
+      "composition": "HA+18 Amino Acids / Collagen III / C-PDRN / Vitamin C / Biomimetic Hair Peptides",
+      "indications": "High-margin medspa facial hydration memberships & non-scarring alopecia scalp reconstruction",
+      "duration": "Bi-weekly / Monthly Clinic Maintenance Programs",
+      "url": "https://plurvelmedical.com/products/plurvel-premium-meso-and-hair-filler/"
+    },
+    {
+      "slug": "pdo-pcl-absorbable-lifting-threads",
+      "name": "PDO & PCL Absorbable Lifting Threads, Blunt Cannulas, 9-Pin Needles & Plurvel+ Knee Gel",
+      "brand": "PLURVEL®",
+      "category": "meso-threads",
+      "formats": "18G–30G Sterile Foil Packs (Mono / Screw / Double Spiral / 3D-6D Fishbone Cog / Nose & Eye)",
+      "composition": "Absorbable Polydioxanone (PDO) & Polycaprolactone (PCL) Sutures + W/L/SB Blunt Cannulas",
+      "indications": "Non-surgical V-line jawline lift, brow & midface suspension, nasal bridge/columella shaping, periorbital smoothing & orthopedic viscosupplementation",
+      "duration": "PDO: 6–12 Months · PCL: 18–24 Months",
+      "url": "https://plurvelmedical.com/products/pdo-pcl-absorbable-lifting-threads/"
+    }
+  ]
+}
