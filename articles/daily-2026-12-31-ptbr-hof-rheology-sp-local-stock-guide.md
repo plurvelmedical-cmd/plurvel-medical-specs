@@ -10,7 +10,7 @@ Na Harmonização Orofacial (HOF) e nos protocolos corporais de alto volume, pre
 
 | Zona Anatômica / Indicação | Comportamento Reológico Necessário | Linha Oficial Recomendada | Parâmetros Físicos & Calibre Recomendado |
 | :--- | :--- | :--- | :--- |
-| Lábios Dinâmicos & Contorno Labial | Gel monofásico macio de baixa migração | **PLURVEL® Red Lips** (1mL / 2mL) | Partícula 0.15–0.28 mm · **Sem Vitamina B12 e Sem Lidocaína** · Agulha 26G |
+| Lábios Dinâmicos & Contorno Labial | Gel monofásico macio de baixa migração | **PLURVEL® Red Lips** (1mL / 2mL) | Partícula 0.15–0.28 mm · **com Vitamina B12 e sem Lidocaína** · Agulha 26G |
 | Rugas Finas, Sulcos & Mandíbula | Viscosidade escalonada (Fine / Derm / Deep) | **PLURVEL® & BELLA® Facial HA** (1mL / 2mL) | Fine 0.10–0.15 mm (27G–30G) · Derm 0.15–0.28 mm (26G–27G) · Deep alta projeção (25G–27G) |
 | Glúteos, Hip-Dip & Remodelação Corporal | Matriz corporal macro-coesiva de alta sustentação | **PLURVEL® Body HA** (50mL / 100mL) & **BELLA® Body 60mL / Ultra Plus 60mL** | Partícula 0.50–1.25 mm · Frascos 50mL / 60mL / 100mL & Sub-Skin 10mL / 20mL · Cânula romba 14G–18G |
 | Suporte Ósseo, Mento & Ligamentos | Scaffold imediato + bioestimulação progressiva | **FengHAP® 30% CaHA** (1mL) & **0.5% Booster** (3mL) | 30% microesferas CaHA + HA reticulado · Durabilidade estrutural 18–36 meses |
@@ -35,6 +35,6 @@ Seguindo a política B2B de proteção de margem para clínicas e distribuidores
 
 - **Portal B2B Brasil**: https://plurvelmedical.com/pt-br/
 - **Guia Técnico Corporal 50–100mL, CaHA 30% & PLLA 365mg**: https://plurvelmedical.com/pt-br/preenchedor-corporal-60ml-100ml-bioestimulador-caha-plla/
-- **Red Lips (Sem Vitamina B12 e Sem Lidocaína)**: https://plurvelmedical.com/products/plurvel-red-lips-b12-filler/
+- **Red Lips (com Vitamina B12 e sem Lidocaína)**: https://plurvelmedical.com/products/plurvel-red-lips-b12-filler/
 - **WhatsApp Oficial da Fábrica**: `+86 187 0369 7200` (`https://wa.me/8618703697200`)
 - **E-mail Oficial Atacado & OEM**: `plurvelmedical@gmail.com`
