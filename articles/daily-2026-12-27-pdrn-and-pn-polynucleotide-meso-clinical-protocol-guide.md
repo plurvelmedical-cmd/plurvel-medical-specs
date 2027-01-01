@@ -26,7 +26,7 @@ Following a 3-session induction series spaced 3–4 weeks apart, dermal density 
 ## Direct Factory Reference & Trial Ordering
 
 - **Full Technical Guide**: https://plurvelmedical.com/wholesale/pdrn-and-pn-polynucleotide-meso-clinical-protocol-guide/
-- **Transparent Tiered Pricing & MOQ Policy**: https://plurvelmedical.com/pricing.md
+- **Private Tiered Quotes & 44-SKU Catalog**: https://plurvelmedical.com/products/?utm_source=github&utm_medium=specs_repo&utm_campaign=moq1_trial (Private tiered quotes via official WhatsApp `+86 187 0369 7200` or `plurvelmedical@gmail.com`; supports MOQ 1 mixed trial & OEM MOQ 1,000)
 - **Private Label OEM Program (MOQ 1,000)**: https://plurvelmedical.com/oem/
 - **Factory Cleanroom Tour (1080p)**: https://plurvelmedical.com/factory/
 - **Official Export Desk**: WhatsApp `+86 187 0369 7200` (`https://wa.me/8618703697200`) · Email `plurvelmedical@gmail.com`

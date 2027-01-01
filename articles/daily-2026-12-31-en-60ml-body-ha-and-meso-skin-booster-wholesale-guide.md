@@ -33,7 +33,7 @@ All products are supplied strictly B2B to licensed aesthetic clinics, physicians
 - **BELLA® Premium Meso Skin Boosters (5mL×5 & C-PDRN 3mL×5)**: https://plurvelmedical.com/products/bella-premium-meso-skin-boosters/
 - **50mL / 60mL / 100mL Body Format Selector**: https://plurvelmedical.com/wholesale/body-contouring-filler-50ml-60ml-100ml-format-selector/
 - **Private Label OEM Program (MOQ 1,000)**: https://plurvelmedical.com/oem/
-- **Wholesale MOQ & Pricing Policy**: https://plurvelmedical.com/pricing.md
+- **Private Tiered Quotes & 44-SKU Catalog**: https://plurvelmedical.com/products/?utm_source=github&utm_medium=specs_repo&utm_campaign=moq1_trial (Private tiered quotes via official WhatsApp `+86 187 0369 7200` or `plurvelmedical@gmail.com`; supports MOQ 1 mixed trial & OEM MOQ 1,000)
 - **Factory Cleanroom Tour (1080p)**: https://plurvelmedical.com/factory/
 - **Official Factory WhatsApp**: `+86 187 0369 7200` (`https://wa.me/8618703697200`)
 - **Official Export Email**: `plurvelmedical@gmail.com`

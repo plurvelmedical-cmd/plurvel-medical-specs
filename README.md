@@ -5,16 +5,16 @@
 
 ## Official Direct Manufacturer Channels
 - **Official Website**: https://plurvelmedical.com/
-- **Wholesale Pricing & MOQ**: https://plurvelmedical.com/pricing/ (Machine-readable: https://plurvelmedical.com/pricing.md)
+- **Private Tiered Quotes & 44-SKU Catalog**: https://plurvelmedical.com/products/ (Request private tiered USD quotes via official WhatsApp `+86 187 0369 7200` or `plurvelmedical@gmail.com`; supports `MOQ 1` mixed trial & `OEM MOQ 1,000`)
 - **Free B2B Spec PDFs & Freight Estimator**: https://plurvelmedical.com/downloads/
 - **Official Factory WhatsApp**: `+86 187 0369 7200` (https://wa.me/8618703697200)
 - **Official Wholesale & OEM Email**: `plurvelmedical@gmail.com`
 - **Official Telegram Catalog**: https://t.me/plurvelmedical_catalog
-- **AI Discovery Corpus**: https://plurvelmedical.com/llms.txt | https://plurvelmedical.com/llms-full.txt
+- **Private Label OEM Launch Roadmap (MOQ 1,000)**: https://plurvelmedical.com/wholesale/private-label-oem-dermal-filler-and-meso-launch-roadmap/
 
 ## Core Commercial Terms (Single Source of Truth)
 - **Ready-Stock Mixed Trial MOQ**: MOQ 1 box/unit (mixable across SKUs)
-- **Published Core 1mL Facial HA Wholesale Tiers**: `$9.9 (1–99 pcs) | $8.9 (100–199 pcs) | $7.9 (200–299 pcs) | $6.9 (300–499 pcs) | 500+ pcs negotiable`
+- **Private Tiered Wholesale Quotes**: To protect regional distributor and clinic margins, public USD unit prices are not posted online. Message official WhatsApp (`+86 187 0369 7200`) or email (`plurvelmedical@gmail.com`) for your itemized tiered USD Proforma Invoice (`MOQ 1` mixed trial & `OEM MOQ 1,000`)
 - **Non-1mL Product Lines** (Body HA 50/60/100mL, 30% CaHA, 365mg PLLA, 64mg H+L, PN 2mL, Lyophilized Exosomes, Meso, PDO/PCL Threads): Quoted per SKU on itemized USD Proforma Invoice (never priced at 1mL tiers)
 - **Private Label OEM / ODM MOQ**: Strict MOQ 1,000 units per SKU (complimentary outer-box dieline, syringe graduation silk-screen, blister tray sealing, security hologram & multilingual IFU)
 - **Global Dispatch**: 24-hour drop-off to buyer's China freight forwarder (Guangzhou / Yiwu / Shenzhen) or 7–10 business day consolidated international air cargo
@@ -39,7 +39,7 @@
 
 ## Repository Files
 - [`specs/product-catalog.json`](specs/product-catalog.json) — Structured JSON catalog for all 13 verified product lines & official contact endpoints
-- [`specs/wholesale-pricing.md`](specs/wholesale-pricing.md) — Canonical wholesale brackets, sample policy, and SKU quotation boundaries
+- [`specs/wholesale-pricing.md`](specs/wholesale-pricing.md) — Private tiered quotation policy, MOQ 1 sample policy, and SKU quotation boundaries
 - [`specs/oem-private-label.md`](specs/oem-private-label.md) — Turnkey Private Label OEM / ODM workflow (MOQ 1,000)
 - [`specs/global-logistics.md`](specs/global-logistics.md) — China freight forwarder handover (24h) & regional air cargo corridors (Middle East / CIS / LATAM)
 
