@@ -1,7 +1,7 @@
 # PLURVEL MEDICAL® — Factory-Direct B2B Product Specifications & OEM Corpus
 
 > Open, machine-readable technical specifications for **PLURVEL®**, **BELLA®**, and **FengHAP®** sterile aesthetic injectables and regenerative consumables (Swiss R&D formulation standard · 30M+ annual sterile unit export capacity).  
-> Updated: `2026-12-23` | Official Flagship Portal: **https://plurvelmedical.com/**
+> Updated: `2027-01-01` | Official Flagship Portal: **https://plurvelmedical.com/**
 
 ## Official Direct Manufacturer Channels
 - **Official Website**: https://plurvelmedical.com/
@@ -25,7 +25,7 @@
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | **Plurvel Bottled HA Body & Sub-Skin Filler (10ml / 20ml / 50ml / 60ml / 100ml)** | PLURVEL® | 10mL / 20mL Syringe · 50mL / 60mL / 100mL Vial | [Specs](https://plurvelmedical.com/products/plurvel-body-filler-50ml-100ml/) |
 | 2 | **Plurvel Monophasic Cross-Linked Facial HA Filler (Fine / Derm / Deep · 1mL & 2mL)** | PLURVEL® | 1mL / 2mL Pre-Filled Syringe + 2 Sterile Needles | [Specs](https://plurvelmedical.com/products/plurvel-facial-ha-dermal-filler/) |
-| 3 | **Plurvel Red Lips Small-Particle Monophasic Lip Filler (1mL / 2mL · B12-Free & Lidocaine-Free)** | PLURVEL® | 1mL / 2mL Pre-Filled Syringe (26G Needles) | [Specs](https://plurvelmedical.com/products/plurvel-red-lips-b12-filler/) |
+| 3 | **Plurvel Red Lips Small-Particle Monophasic Lip Filler (1mL / 2mL · with Vitamin B12 & Lidocaine)** | PLURVEL® | 1mL / 2mL Pre-Filled Syringe (26G Needles) | [Specs](https://plurvelmedical.com/products/plurvel-red-lips-b12-filler/) |
 | 4 | **BELLA Monophasic Cross-Linked HA Dermal Filler Series (Fine / Derm / Lips / Deep · 1mL)** | BELLA® | 1mL Pre-Filled Syringe (Fine / Derm / Lips / Deep) | [Specs](https://plurvelmedical.com/products/bella-dermal-filler-fine-derm-deep/) |
 | 5 | **BELLA HA Body 60mL, Ultra Plus 60mL & Sub-Skin 20mL Body Contouring Series** | BELLA® | 60mL Sterile Vial (HA Body & Ultra Plus) · 10mL / 20mL Sub-Skin Syringe | [Specs](https://plurvelmedical.com/products/bella-body-filler-60ml-subskin/) |
 | 6 | **BELLA Premium Meso Skin Booster Series (HA+18 / Vitamin C / C-PDRN / Collagen III)** | BELLA® | 5mL × 5 Vials / Box (C-PDRN: 3mL × 5 Vials) | [Specs](https://plurvelmedical.com/products/bella-premium-meso-skin-boosters/) |

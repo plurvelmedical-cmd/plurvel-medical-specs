@@ -22,7 +22,7 @@ Antes de liberar qualquer pagamento B2B para importação ou reposição comerci
 1. **Correspondência entre COA e Rótulo Físico**: confirmar que o número de lote (`LOT`) e a data de validade impressos na caixa e na seringa/frasco batem exatamente com o *Certificate of Analysis* (COA) emitido pela fábrica.
 2. **MSDS para Triagem Aérea Segura**: exigir a *Material Safety Data Sheet* (MSDS) para desembaraço e embarque aéreo regular de géis de ácido hialurônico, CaHA 30%, PLLA 365mg e exossomos.
 3. **Estabilidade Térmica Sem Gelo Seco**: para remessas aéreas China–Brasil em clima quente, confirmar que **PLURVEL® PLLA 365mg** e as **4 linhas de Exossomos liofilizados** são estáveis em temperatura ambiente (2°C–30°C), dispensando custos e riscos de cadeia fria com gelo seco.
-4. **Verificação de Formulação Específica (Red Lips)**: confirmar em ficha técnica que o **PLURVEL® Red Lips (1mL / 2mL)** é formulado **com Vitamina B12 e sem Lidocaína** (ácido hialurônico reticulado monofásico de partículas 0.15–0.28 mm com agulha 26G).
+4. **Verificação de Formulação Específica (Red Lips)**: confirmar em ficha técnica que o **PLURVEL® Red Lips (1mL / 2mL)** é formulado **com Vitamina B12 e Lidocaína** (ácido hialurônico reticulado monofásico de partículas 0.15–0.28 mm com agulha 26G).
 5. **Prova em Vídeo Antes da Coleta**: para embarques direto da China, solicitar filmagem em tempo real da caixa fechada com *shipping mark* do agente e números de lote antes do despacho.
 
 ## Fronteira Regulatória B2B (Conselhos Profissionais & AFE)
